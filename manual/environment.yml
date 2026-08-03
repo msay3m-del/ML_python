@@ -1,0 +1,13 @@
+name: assignment5_py
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - ipykernel
+  - jupyterlab
+  - matplotlib
+  - numpy
+  - pandas
+  - python=3.10
+  - scikit-learn
+  - scipy
